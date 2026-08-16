@@ -5,7 +5,7 @@
 for a few years now, there has been a sort of *illness* amongst the non-tech community. and that illness isn't a mental one. rather, it is the inability to tell the difference between a decomp, a recomp, and a port.
 
 <center>
-<img src="../img/decomp-vs-recomp-vs-port/the_reddit_plague.png"></img>
+<img src="../img/decomp-vs-recomp-vs-port/the_reddit_plague.png">
 <br>
 <i>r/decomps - claims to be a decomp subreddit but allows recomp posts</i>
 </center>
@@ -22,7 +22,7 @@ there are 2 types of decomps currently: **non-matching** and **matching**. let's
 
 ### non-matching decomp
 <center>
-<img src="../img/decomp-vs-recomp-vs-port/devilution.png"></img>
+<img src="../img/decomp-vs-recomp-vs-port/devilution.png">
 <br>
 <i>devilution, an early non-matching decomp of diablo 1 that is equivalent-ish</i>
 </center>
@@ -35,7 +35,7 @@ for example, someone might decompile an iOS game, but they won't be able to matc
 
 ### matching decomp
 <center>
-<img src="../img/decomp-vs-recomp-vs-port/pikmin.png"></img>
+<img src="../img/decomp-vs-recomp-vs-port/pikmin.png">
 <br>
 <i>a matching decomp of pikmin 1, one of the first gamecube games to be 100% matched</i>
 </center>
@@ -50,7 +50,7 @@ however, even though it's called a "matching decomp" does not mean that it will 
 
 ## what is a recomp?
 <center>
-<img src="../img/decomp-vs-recomp-vs-port/zelda64recomp.png"></img>
+<img src="../img/decomp-vs-recomp-vs-port/zelda64recomp.png">
 <br>
 <i>a recompilation of majora's mask, one of the first n64 recomps</i>
 </center>
@@ -63,7 +63,7 @@ there are many reasons why recomps are done, rather than doing a decomp. the mai
 
 ## what is a port?
 <center>
-<img src="../img/decomp-vs-recomp-vs-port/dusklight.png"></img>
+<img src="../img/decomp-vs-recomp-vs-port/dusklight.png">
 <br>
 <i>dusklight, one of the first ports of a gamecube/wii game (twilight princess) to PC</i>
 </center>
